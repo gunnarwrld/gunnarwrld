@@ -33,7 +33,7 @@ A Java 21 double-entry payments ledger for synthetic account transfers: idempote
 
 Pulls live and historical match data from API-Football, normalizes it into PostgreSQL, and serves it through cached, rate-limited REST endpoints. Background workers sync leagues, teams and fixtures, and live score changes are pushed to clients over WebSockets.
 
-[Live API](https://futboldataaggregatorapi-production.up.railway.app) · [Repository](https://github.com/gunnarwrld/futbol_data_aggregator_api)
+[Live API](https://futboldataaggregatorapi-production.up.railway.app/api/v1/leagues) · [Repository](https://github.com/gunnarwrld/futbol_data_aggregator_api)
 
 ### 🏟️ Matchday Hub
 **C# · ASP.NET Core · PostgreSQL · SignalR · Redis · Testcontainers**
@@ -67,12 +67,12 @@ Premier League crowd-sourced market-value predictor: point-in-time XGBoost estim
 
 ## Now building
 
-### 🔍 Finvigil
-**Python · LangGraph · XGBoost**
+### 📱 Forge Wallet
+**Kotlin · Jetpack Compose · Room · WorkManager · Retrofit · Hilt**
 
-An autonomous multi-agent AML and fraud investigation engine over a double-entry bank ledger.
+An offline-first Android client for Ledger Forge. A send is written to a Room outbox and posted with the same Idempotency-Key, so it survives airplane mode and process death and settles exactly once. An Activity screen holds the full statement: a refused transfer can be retried under a new Idempotency-Key or dismissed. Home, Send and Activity use design system v1, and a `core:ui` module holds the transfer and status views the features share. Still ahead: the review step, biometric step-up, and the full send state machine.
 
-[Repository](https://github.com/gunnarwrld/finvigil)
+[Repository](https://github.com/gunnarwrld/forge-wallet-android)
 
 ---
 
