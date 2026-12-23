@@ -70,7 +70,7 @@ Premier League crowd-sourced market-value predictor: point-in-time XGBoost estim
 ### 📱 Forge Wallet
 **Kotlin · Jetpack Compose · Room · WorkManager · Retrofit · Hilt**
 
-An offline-first Android client for Ledger Forge. A send is written to a Room outbox and posted with the same Idempotency-Key, so it survives airplane mode and process death and settles exactly once. An Activity screen holds the full statement: a refused transfer can be retried under a new Idempotency-Key or dismissed. Home, Send and Activity use design system v1, and a `core:ui` module holds the transfer and status views the features share. Still ahead: the review step, biometric step-up, and the full send state machine.
+An offline-first Android client for Ledger Forge. A send is written to a Room outbox and posted with the same Idempotency-Key, so it survives airplane mode and process death and settles exactly once. An Activity screen holds the full statement: a refused transfer can be retried under a new Idempotency-Key or dismissed. Sending the same amount to the same person again within two minutes asks for confirmation first. Home, Send and Activity use design system v1, and a `core:ui` module holds the transfer and status views the features share. It runs with synthetic money against a local Ledger Forge and has been checked on an emulator, not on a physical device. Still ahead: the review step, biometric step-up, and the full send state machine.
 
 [Repository](https://github.com/gunnarwrld/forge-wallet-android)
 
